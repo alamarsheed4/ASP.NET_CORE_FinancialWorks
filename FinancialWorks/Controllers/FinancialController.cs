@@ -7,7 +7,7 @@ namespace FinancialWorks.Controllers
     public class FinancialController : ControllerBase
     {
 
-        [HttpGet(Name ="GetCompanyDetails")]
+        [HttpGet("GetCompanyDetails")]
         public IActionResult GetComapnyData()
         {
             return Ok("Total Revenue in 2026 : $234553");
